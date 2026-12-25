@@ -20,7 +20,7 @@ My academic interests lie at the intersection of Animal Breeding, Quantitative G
 - Genetic Evaluation software:renumf90,BLUPF90
 - Genetic Simulation: AlphaSimR(package of R)
 
-## Featured Research Projects
+## Featured Projects
 
 1. developed a Large-scale Pedigree Analysis tool
 
