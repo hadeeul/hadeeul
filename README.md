@@ -16,7 +16,7 @@ My academic interests lie at the intersection of Animal Breeding, Quantitative G
 
 ## Programming & Tools
 
-- Languages: Fortran, R
+- Languages: Fortran, R , python(Basic)
 - Genetic Evaluation: BLUPF90
 - Genetic Simulation: AlphaSimR
 - Methods: BLUP, Pedigree Analysis, Statistical Modeling
