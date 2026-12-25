@@ -17,12 +17,12 @@ My academic interests lie at the intersection of Animal Breeding, Quantitative G
 ## Programming & Tools
 
 - Languages: Fortran, R , python(Basic)
-- Genetic Evaluation: BLUPF90
-- Genetic Simulation: AlphaSimR
-- Methods: BLUP, Pedigree Analysis, Statistical Modeling
-** Featured Research Projects
+- Genetic Evaluation software: BLUPF90
+- Genetic Simulation: AlphaSimR(package of R)
 
-1. Large-scale Pedigree Analysis
+## Featured Research Projects
+
+1. developed a Large-scale Pedigree Analysis tool
 
 - Construction of Direct Numerator Relationship Matrix (NRM).
 - Henderson's Inverse Relationship Matrix using Fortran.
