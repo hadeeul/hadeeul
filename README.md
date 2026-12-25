@@ -6,7 +6,7 @@ I am an undergraduate student of Animal Husbandry at Bangladesh Agricultural Uni
 
 My academic interests lie at the intersection of Animal Breeding, Quantitative Genetics, and Computational Biology. I am interested in applying statistical and computational approaches to genetic evaluation and livestock improvement.
 
-** Research Interests
+## Research Interests
 
 - Quantitative Genetics
 - Animal Breeding and Genetic Evaluation
@@ -14,7 +14,7 @@ My academic interests lie at the intersection of Animal Breeding, Quantitative G
 - Breeding Value Estimation
 - Computational Animal Breeding
 
-** Programming & Tools
+## Programming & Tools
 
 - Languages: Fortran, R
 - Genetic Evaluation: BLUPF90
@@ -40,13 +40,13 @@ My academic interests lie at the intersection of Animal Breeding, Quantitative G
 - Breeding value estimation.
 - Practical exploration of genetic evaluation methods.
 
-** Current Focus
+## Current Focus
 
 - Developing computational skills in quantitative genetics.
 - Learning advanced statistical and genetic evaluation methods.
 - Exploring international research opportunities in animal breeding.
 
-** Connect With Me
+## Connect With Me
 
 - Email: hadee.2203152@bau.edu.bd
 - GitHub: https://github.com/hadeeul
