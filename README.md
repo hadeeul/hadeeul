@@ -27,7 +27,7 @@ A high-performance computational tool built in **Fortran** for constructing rela
 * **Direct & Inverse NRM:** Automated construction of both the direct Numerator Relationship Matrix ($\mathbf{A}$) and Henderson's Inverse ($\mathbf{A}^{-1}$) directly from pedigree files.
 * **Sparse Matrix Optimization:** Implemented hash-map indexing and sparse triplet storage to bypass dense matrix memory bottlenecks, processing **180,000+ animals in ~2 minutes 13 seconds**.
 * **Automated Export:** Generates dense matrices for small verification pedigrees ($\le 100$ animals) and sparse coordinate files ready for Mixed Model Equations (MME).
-* 🔗 **Repository:** [NRM_CONSTRUCTION_TOOL](https://github.com/hadeeul/Fortran-based-NRM-construction-tool)
+* 🔗 **Repository:** [NRM_Construction_tool](https://github.com/hadeeul/Fortran-based-NRM-construction-tool)
 
 ---
 
