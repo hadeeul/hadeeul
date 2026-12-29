@@ -23,13 +23,13 @@ My academic interests lie at the intersection of Animal Breeding, Quantitative G
 ## Featured Projects
 
 ### 1. NRM_HADEEUL *(Fortran)*
-Constructs the direct Numerator Relationship Matrix ($\mathbf{A}$) and Henderson's Inverse ($\mathbf{A}^{-1}$) using sparse-matrix algorithms, processing **180,000+ pedigree animals in ~2m 13s**.
+Constructs the direct Numerator Relationship Matrix ($\mathbf{A}$) and Henderson's Inverse ($\mathbf{A}^{-1}$) using sparse-matrix algorithms, processing 180,000+ pedigree animals in ~2m 13s.
 
 ### 2. Phenotypic_vs_random_selection *(R / AlphaSimR)*
-Stochastic multi-generation breeding simulation in **AlphaSimR** comparing genetic progress for Average Daily Gain (ADG) under **phenotypic selection vs. random mating** across 20 replicates.
+Stochastic multi-generation breeding simulation in AlphaSimR comparing genetic progress for Average Daily Gain (ADG) under phenotypic selection vs. random mating across 20 replicates.
 
 ### 3. Impact_of_selection_on_variance_components *(R, AlphaSimR & BLUPF90+)*
-Automated two-way pipeline linking **AlphaSimR** with **RENUMF90**, **BLUPF90+**, and **AIREML90** across 10 generations to evaluate PBLUP selection response and variance component changes.
+Automated two-way pipeline linking AlphaSimR with RENUMF90, BLUPF90+, and AIREML90 across 10 generations to evaluate PBLUP selection response and variance component changes.
 
 
 ## Current Focus
